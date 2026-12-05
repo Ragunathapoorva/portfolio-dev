@@ -7,7 +7,7 @@ A modern, animated personal portfolio built with **Next.js 15**, **React 19**, *
 
 [![Live Site](https://img.shields.io/badge/Live-ragunath.dev-000?style=for-the-badge&logo=vercel&logoColor=white)](https://ragunath.dev)
 &nbsp;
-[![Stars](https://img.shields.io/github/stars/Ragunathapoorva/portfolio-website?style=for-the-badge&logo=github&color=f5c518)](https://github.com/Ragunathapoorva/portfolio-website/stargazers)
+[![Stars](https://img.shields.io/github/stars/Ragunathapoorva/portfolio-website?style=for-the-badge&logo=github&color=f5c518)](https://github.com/Ragunathapoorva/portfolio-dev)
 &nbsp;
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue?style=for-the-badge)](./LICENSE)
 
