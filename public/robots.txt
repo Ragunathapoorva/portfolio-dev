@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://ragunath.dev
+
+# Sitemaps
+Sitemap: https://ragunath.dev/sitemap.xml
